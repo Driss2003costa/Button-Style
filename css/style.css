@@ -1,0 +1,193 @@
+:root{
+    --purple: rgb(37, 0, 85);
+    --darkpurple: rgb(17, 0, 32);
+    --white: white;
+    --black: rgb(0, 0, 0);
+    --lightpurple: rgb(57, 0, 133);
+}
+body{
+    background-color: var(--darkpurple);
+    height: 100vh;
+}
+.container{
+    width: 100px;
+    height: 100px;
+    background-color: var(--purple);
+    border-radius: 20px;
+    transition: width 2s ease, height 2s ease;
+    transition-delay: 3s;
+    overflow: hidden;
+
+}
+.grid{
+    width: 100px;
+    height: 100px;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    transition-delay: 10s;
+    transition: all 15s ease;
+}
+
+.parent{
+    border-radius: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    width: 50px;
+    height: 50px;
+    place-items: center;
+    transition: all 5.5s ease;
+    transition-delay: 10s;
+}
+
+.parent > div {
+    border-radius: 50%;
+    width: 10px;
+    height: 10px;
+    background-color: var(--white);
+}
+.container:hover{
+    width: 1000px;
+    height: 1000px;
+    border-radius: 50px;
+    transition-delay: 0s;
+}
+
+.container:hover > .grid > .parent {
+    width: 50%;
+    height: 50%;
+    transition-delay: 5s;
+    transition: all 10s ease;
+}
+
+.container:hover > .grid{
+    width: 100%;
+    height: 100%;
+    transition-delay: 1s;
+    transition: all 1s ease;
+}
+
+
+.container:hover > .grid > .parent > .game {
+    background-color: var(--lightpurple);
+    transform: translate(-200px, -200px);
+
+    width: 100%;
+    height: 100%;
+}
+.container:hover > .grid > .parent > .social {
+    background-color: var(--lightpurple);
+    transform: translate(0px, -200px);
+
+    width: 100%;
+    height: 100%;
+}
+.container:hover > .grid > .parent > .music {
+    background-color: var(--lightpurple);
+    transform: translate(200px, -200px);
+
+    width: 100%;
+    height: 100%;
+}
+.container:hover > .grid > .parent > .play {
+    background-color: var(--lightpurple);
+    transform: translate(-200px, 0px);
+
+    width: 100%;
+    height: 100%;
+}
+.container:hover > .grid > .parent > .food {
+    background-color: var(--lightpurple);
+    transform: translate(0px, 0px);
+    transition-delay: 2.5s;
+    width: 100%;
+    height: 100%;
+}
+.container:hover > .grid > .parent > .dev {
+    background-color: var(--lightpurple);
+    transform: translate(200px, 0px);
+    width: 100%;
+    height: 100%;
+}
+.container:hover > .grid > .parent > .glasses {
+    background-color: var(--lightpurple);
+    transform: translate(-200px, 200px);
+    width: 100%;
+    height: 100%;
+}
+.container:hover > .grid > .parent > .dark {
+    background-color: var(--lightpurple);
+    transform: translate(0px, 200px);
+    width: 100%;
+    height: 100%;
+}
+.container:hover > .grid > .parent > .bitcoin { 
+    background-color: var(--lightpurple);
+    transform: translate(200px, 200px);
+    width: 100%;
+    height: 100%;
+}
+
+.game{
+    transition: all 2s ease;
+    transition-delay: 0.5s;
+}
+.social{
+    transition: all 2s ease;
+    transition-delay: 0.8s;
+}
+.music{
+    transition: all 2s ease;
+    transition-delay: 1.2s;
+}
+.play{
+    transition: all 2s ease;
+    transition-delay: 1.6s;
+}
+.food{
+    transition: all 2s ease;
+    transition-delay: 3.5s;
+}
+.dev{
+    transition: all 2s ease;
+    transition-delay: 2s;
+}
+.glasses{
+    transition: all 2s ease;
+    transition-delay: 2.4s;
+}
+.dark{
+    transition: all 2s ease;
+    transition-delay: 2.8s;
+}
+.bitcoin{
+    transition: all 2s ease;
+    transition-delay: 3.2s;
+}
+
+.icon{
+    width: 50%;
+    opacity: 1;
+    filter: invert();
+}
+
+.flexcenter{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+img{
+    transition: all 2s ease;
+}
+
+.game:hover img, .social:hover img, .music:hover img, .play:hover img, .food:hover img, .dev:hover img, .glasses:hover img, .dark:hover img, .bitcoin:hover img{
+    filter: invert(20%) sepia(100%) saturate(5000%) hue-rotate(-10deg) brightness(1) drop-shadow(0 0 20px rgb(255, 255, 255));
+}
+button{
+    background: none;
+    border: none;
+}
+a{
+    display: flex;
+    justify-content: center;
+}
